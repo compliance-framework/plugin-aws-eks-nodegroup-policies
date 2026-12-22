@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.1.3](https://github.com/compliance-framework/plugin-aws-eks-nodegroup-policies/compare/v0.1.2...v0.1.3) (2026-12-22)
+
+
+### Bug Fixes
+
+* **deps:** bump opa to v1.23.0 ([#15](https://github.com/compliance-framework/plugin-aws-eks-nodegroup-policies/issues/15)) ([1435acc](https://github.com/compliance-framework/plugin-aws-eks-nodegroup-policies/commit/1435acc63e17d65916a177e7b81ff69adb4f5e88))
+
 ## [0.1.2](https://github.com/compliance-framework/plugin-aws-eks-nodegroup-policies/compare/v0.1.1...v0.1.2) (2026-12-02)
 
 
